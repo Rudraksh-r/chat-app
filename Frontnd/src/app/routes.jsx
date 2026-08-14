@@ -39,7 +39,7 @@ export default function AppRoutes() {
   // Show a loading spinner while we verify the session cookie with the backend
   if (isCheckingAuth || isLoggingOut) {
     return (
-      <div className="min-h-screen bg-[#0F172A] flex items-center justify-center">
+      <div className="min-h-[100dvh] bg-[#0F172A] flex items-center justify-center">
         <Loader2 className="w-10 h-10 text-indigo-500 animate-spin" />
       </div>
     );

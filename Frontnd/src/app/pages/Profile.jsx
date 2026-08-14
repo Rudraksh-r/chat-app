@@ -139,8 +139,8 @@ export function Profile() {
   const displayAvatar = avatarPreview || getAvatarUrl(authUser);
 
   return (
-    <main className="min-h-screen bg-background text-foreground">
-      <div className="mx-auto flex min-h-screen w-full max-w-2xl flex-col px-4 pb-10 pt-4">
+    <main className="min-h-[100dvh] bg-background text-foreground">
+      <div className="mx-auto flex min-h-[100dvh] w-full max-w-2xl flex-col px-4 pb-10 pt-4">
         <header className="relative flex min-h-12 items-center justify-center">
           <Button
             variant="ghost"

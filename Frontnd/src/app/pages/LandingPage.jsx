@@ -386,7 +386,7 @@ export function LandingPage() {
       </div>
 
       {/* ── Hero Section ── */}
-      <section className="relative min-h-screen flex flex-col items-center justify-center px-6 pt-32 pb-20">
+      <section className="relative min-h-[100dvh] flex flex-col items-center justify-center px-6 pt-32 pb-20">
         <div className="w-full max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 lg:gap-8 items-center">
           
           {/* Left: Copy */}

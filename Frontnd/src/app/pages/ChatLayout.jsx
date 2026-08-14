@@ -471,7 +471,7 @@ export function ChatLayout() {
 
   if (needsKeyRestore) {
     return (
-      <div className="flex h-screen w-full flex-col items-center justify-center bg-background px-4">
+      <div className="flex h-[100dvh] w-full flex-col items-center justify-center bg-background px-4">
         <div className="glass-thick w-full max-w-md rounded-[32px] p-8 text-center border border-border">
           <div className="mb-6 flex mx-auto size-16 items-center justify-center rounded-full bg-primary/10 text-primary">
             <Settings className="size-8 animate-pulse" />
@@ -512,7 +512,7 @@ export function ChatLayout() {
   }
 
   return (
-    <div className="flex h-screen w-full overflow-hidden bg-background font-sans text-foreground app-shell relative">
+    <div className="flex h-[100dvh] w-full overflow-hidden bg-background font-sans text-foreground app-shell relative">
       {/* Sidebar - Base Layer */}
       <div className="relative z-0 flex h-full w-full shrink-0 flex-col bg-sidebar md:w-[360px] md:border-r md:border-sidebar-border">
         {/* Sidebar Header */}
@@ -735,10 +735,10 @@ export function ChatLayout() {
         {(!isMobile || activeConversation) && (
           <Motion.div
             key="chat-area"
-            initial={isMobile ? { x: "100%" } : false}
-            animate={{ x: 0 }}
-            exit={isMobile ? { x: "100%" } : {}}
-            transition={{ type: "spring", bounce: 0, duration: 0.4 }}
+            initial={isMobile ? { opacity: 0, scale: 0.95, y: 20 } : false}
+            animate={{ opacity: 1, scale: 1, y: 0, x: 0 }}
+            exit={isMobile ? { opacity: 0, scale: 0.95, y: 20 } : {}}
+            transition={{ type: "spring", stiffness: 100, damping: 20 }}
             drag={isMobile ? "x" : false}
             dragConstraints={{ left: 0 }}
             dragElastic={0.1}

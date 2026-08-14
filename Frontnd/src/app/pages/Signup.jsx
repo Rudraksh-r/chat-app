@@ -22,7 +22,7 @@ export function Signup() {
   };
 
   return (
-    <main className="flex min-h-screen w-full items-center justify-center bg-background px-4 py-8 text-foreground">
+    <main className="flex min-h-[100dvh] w-full items-center justify-center bg-background px-4 py-8 text-foreground">
       <Motion.section
         initial={{ opacity: 0, y: 16, scale: 0.95 }}
         animate={{ opacity: 1, y: 0, scale: 1 }}
